@@ -2420,8 +2420,8 @@ packages:
   '@vaadin/checkbox@25.1.9':
     resolution: {integrity: sha512-SM21L03RTSdiZfW0Wo/0ydyAXeo/9PixL6ZUovMetMMZjTQo39yNUnsjVnKkn3BruKKjeKDr96N0827xIu/HYA==}
 
-  '@vaadin/component-base@25.1.9':
-    resolution: {integrity: sha512-oh/rUhp0J0Ara3C66+ZPv9V8UOylB1Wy5ThOdy0bdmrB2gI0nCL4m3Dn26WKClQFyZsPpEMCskp3LZcUG3Eavg==}
+  '@vaadin/component-base@25.1.15':
+    resolution: {integrity: sha512-4AjTTaHkuDNx9MCjqU2HGLnOenUSCAnvO1jpEqoRtLARayXFrdSqbTm80RB4m7C1QuVIKB2xb4KUGgx5fExQvw==}
 
   '@vaadin/field-base@25.1.9':
     resolution: {integrity: sha512-XOkahGBz3+QBfXFQAMPFQVAk0IYuYv8jhoqcsTztIbQTrkZ4kJ3ivXnniqwvvpkoD9ch4jP8rdYhSCnMXxWzwQ==}
@@ -5039,6 +5039,7 @@ packages:
   marked-terminal@7.3.0:
     resolution: {integrity: sha512-t4rBvPsHc57uE/2nJOLmMbZCQ4tgAccAED3ngXQqW6g+TxA488JzJ+FK3lQkzBQOI1mRV/r/Kq+1ZlJ4D0owQw==}
     engines: {node: '>=16.0.0'}
+    deprecated: Contains a bug, please upgrade to 7.3.1
     peerDependencies:
       marked: '>=1 <16'
 
@@ -9207,19 +9208,19 @@ snapshots:
   '@vaadin/a11y-base@25.1.9':
     dependencies:
       '@open-wc/dedupe-mixin': 1.4.0
-      '@vaadin/component-base': 25.1.9
+      '@vaadin/component-base': 25.1.15
       lit: 3.3.3
 
   '@vaadin/checkbox@25.1.9':
     dependencies:
       '@open-wc/dedupe-mixin': 1.4.0
       '@vaadin/a11y-base': 25.1.9
-      '@vaadin/component-base': 25.1.9
+      '@vaadin/component-base': 25.1.15
       '@vaadin/field-base': 25.1.9
       '@vaadin/vaadin-themable-mixin': 25.1.9
       lit: 3.3.3
 
-  '@vaadin/component-base@25.1.9':
+  '@vaadin/component-base@25.1.15':
     dependencies:
       '@open-wc/dedupe-mixin': 1.4.0
       '@vaadin/vaadin-development-mode-detector': 2.0.7
@@ -9230,7 +9231,7 @@ snapshots:
     dependencies:
       '@open-wc/dedupe-mixin': 1.4.0
       '@vaadin/a11y-base': 25.1.9
-      '@vaadin/component-base': 25.1.9
+      '@vaadin/component-base': 25.1.15
       lit: 3.3.3
 
   '@vaadin/grid@25.1.9':
@@ -9238,7 +9239,7 @@ snapshots:
       '@open-wc/dedupe-mixin': 1.4.0
       '@vaadin/a11y-base': 25.1.9
       '@vaadin/checkbox': 25.1.9
-      '@vaadin/component-base': 25.1.9
+      '@vaadin/component-base': 25.1.15
       '@vaadin/lit-renderer': 25.1.9
       '@vaadin/text-field': 25.1.9
       '@vaadin/vaadin-themable-mixin': 25.1.9
@@ -9246,7 +9247,7 @@ snapshots:
 
   '@vaadin/input-container@25.1.9':
     dependencies:
-      '@vaadin/component-base': 25.1.9
+      '@vaadin/component-base': 25.1.15
       '@vaadin/vaadin-themable-mixin': 25.1.9
       lit: 3.3.3
 
@@ -9258,7 +9259,7 @@ snapshots:
     dependencies:
       '@open-wc/dedupe-mixin': 1.4.0
       '@vaadin/a11y-base': 25.1.9
-      '@vaadin/component-base': 25.1.9
+      '@vaadin/component-base': 25.1.15
       '@vaadin/field-base': 25.1.9
       '@vaadin/input-container': 25.1.9
       '@vaadin/vaadin-themable-mixin': 25.1.9
@@ -9269,7 +9270,7 @@ snapshots:
   '@vaadin/vaadin-themable-mixin@25.1.9':
     dependencies:
       '@open-wc/dedupe-mixin': 1.4.0
-      '@vaadin/component-base': 25.1.9
+      '@vaadin/component-base': 25.1.15
       lit: 3.3.3
 
   '@vaadin/vaadin-usage-statistics@2.1.3':
