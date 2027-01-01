@@ -19,7 +19,7 @@ jobs:
       id-token: write
     steps:
       - name: 🏷️ Extract package name from tag
-        uses: MeilCli/regex-match@v3.0.11
+        uses: MeilCli/regex-match@v3.0.17
         id: folder
         with:
           regex_pattern: '.*(?=-v*)'
